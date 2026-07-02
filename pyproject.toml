@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adash-net"
+version = "0.1.0"
+description = "SH-order-aware AdaSH-Net for mouse-brain FOD optimization"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "h5py>=3.8",
+  "nibabel>=5.0",
+  "torch>=2.0",
+  "tqdm>=4.64",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
